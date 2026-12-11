@@ -2,6 +2,8 @@
 
 A fictional starting point for the shops and makers design family. Everything about Claymere Ceramics is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-02-shops-and-makers/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-02-shops-and-makers/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Claymere Ceramics home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Claymere Ceramics home page on a phone" width="22%">
