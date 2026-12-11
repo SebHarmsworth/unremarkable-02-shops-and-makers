@@ -1,0 +1,64 @@
+{
+  "name": "Claymere Ceramics",
+  "tagline": "Handmade ceramics for the everyday table",
+  "description": "Browse tableware and talk to us about pieces made to order.",
+  "theme": {
+    "preset": "market-editorial"
+  },
+  "header_layout": "standard",
+  "footer_layout": "compact",
+  "mobile_call_bar": false,
+  "nav": [
+    {
+      "label": "Collections",
+      "link": "/collections/"
+    },
+    {
+      "label": "Visit",
+      "link": "/visit/"
+    },
+    {
+      "label": "Commissions",
+      "link": "/commissions/"
+    },
+    {
+      "label": "Stockists",
+      "link": "/stockists/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Browse collections",
+    "link": "/collections/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Claymere Ceramics is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
