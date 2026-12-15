@@ -1,5 +1,6 @@
 ---
 title: "Visit"
+description: "Opening hours, address and studio days at the Claymere Ceramics workshop and shop in Kiln Yard, with parking and step-free access."
 noindex: true
-sections: [{"_block": "text", "title": "Visit", "body": "<p>Ask when the workshop is open and where to collect orders.</p>"}]
+sections: [{"_block": "text", "title": "Visit the workshop shop", "body": "<p>Our shop is in the workshop, at Unit 3, Kiln Yard, off Station Road. You can see pieces in the glaze they will arrive in, and watch the wheel when Ruth is throwing. There is a step-free entrance from the yard and free parking outside.</p>"}, {"_block": "hours", "layout": "table", "title": "Shop hours", "text": "[fill in: bank holiday and workshop closures | example: Closed on bank holidays and for the last week of August]"}, {"_block": "map", "title": "Finding Kiln Yard", "text": "Five minutes' walk from Claymere station. Turn right out of the station and look for the brick archway before the bridge.", "place": "Unit 3, Kiln Yard, Station Road, Claymere CL1 4KY"}, {"_block": "events", "layout": "upcoming", "title": "Studio days and makers' markets", "intro": "Open studios are free. Workshops need booking.", "count": 3}, {"_block": "cta", "style": "inline", "title": "Collect an order or book a taster", "text": "Click and collect is free from the shop during opening hours.", "button": {"label": "Contact the shop", "link": "/contact/"}, "secondary": {"label": "Call 01632 960377", "link": "tel:01632960377"}}]
 ---

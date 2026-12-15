@@ -1,7 +1,7 @@
 {
   "name": "Claymere Ceramics",
   "tagline": "Handmade ceramics for the everyday table",
-  "description": "Browse tableware and talk to us about pieces made to order.",
+  "description": "Handmade stoneware for the everyday table, thrown in Claymere.",
   "theme": {
     "preset": "market-editorial"
   },
@@ -14,16 +14,16 @@
       "link": "/collections/"
     },
     {
-      "label": "Visit",
-      "link": "/visit/"
-    },
-    {
       "label": "Commissions",
       "link": "/commissions/"
     },
     {
       "label": "Stockists",
       "link": "/stockists/"
+    },
+    {
+      "label": "Visit",
+      "link": "/visit/"
     },
     {
       "label": "About",
@@ -35,16 +35,49 @@
     }
   ],
   "main_action": {
-    "label": "Browse collections",
+    "label": "Shop the collection",
     "link": "/collections/"
   },
-  "contact": {},
+  "contact": {
+    "phone": "01632 960377",
+    "email": "shop@example.com",
+    "address": "Unit 3, Kiln Yard, Station Road, Claymere CL1 4KY",
+    "hours": "[fill in: confirmed shop hours | example: Wednesday to Saturday 10am to 5pm, closed Sunday to Tuesday]"
+  },
   "footer": {
     "text": "Claymere Ceramics is a fictional example.",
     "columns": [
       {
         "title": "Site information",
         "links": [
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
+          {
+            "label": "Delivery and returns",
+            "link": "/delivery-and-returns/"
+          },
           {
             "label": "Privacy",
             "link": "/privacy/"
@@ -60,5 +93,33 @@
         ]
       }
     ]
+  },
+  "motion": "subtle",
+  "business": {
+    "type": "Store",
+    "street_address": "Unit 3, Kiln Yard, Station Road",
+    "locality": "Claymere",
+    "postal_code": "CL1 4KY",
+    "country": "GB",
+    "price_range": "££",
+    "hours": [
+      {
+        "days": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ],
+    "legal": {
+      "registered_name": "[fill in: legal trader name | example: Claymere Ceramics Ltd]",
+      "company_number": "[fill in: company number | example: 00000000]",
+      "registered_office": "[fill in: registered office | example: Unit 3, Kiln Yard, Station Road, Claymere CL1 4KY]",
+      "registered_in": "[fill in: place of registration | example: England and Wales]",
+      "vat_number": "[fill in: VAT number, if registered | example: GB 000 0000 00]"
+    }
   }
 }

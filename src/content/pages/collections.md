@@ -1,5 +1,6 @@
 ---
 title: "Collections"
+description: "Handmade stoneware tableware, mugs, serving pieces and vases from Claymere Ceramics, with prices and how to order."
 noindex: true
-sections: [{"_block": "text", "title": "Collections", "body": "<p>Explore tableware, mugs and serving pieces.</p>"}, {"_block": "items", "title": "Featured ceramics", "kind": "product"}]
+sections: [{"_block": "text", "title": "Tableware, serving pieces and vases", "body": "<p>Everything here is thrown by hand in our Claymere workshop, so sizes and glaze vary slightly from piece to piece. All our tableware is dishwasher safe and food safe. If a piece is sold out, ask us: we usually fire a new batch every month.</p><p>To buy, choose <strong>Ask to buy</strong> on a piece and we will confirm stock, delivery and payment by email. We do not take card details on this website.</p>"}, {"_block": "items", "kind": "product", "layout": "products", "title": "The collection"}, {"_block": "faq", "title": "Ordering and delivery", "items": [{"question": "How long does delivery take?", "answer": "[fill in: delivery times and costs | example: We post within three working days by tracked Royal Mail, £4.50 in the UK and free over £60]"}, {"question": "Can I return something?", "answer": "Yes. See our delivery and returns page for your 14-day right to cancel an online order."}, {"question": "Can I order a set in a different colour?", "answer": "Often, yes. Ask about a commission and tell us the colours you have in mind."}]}]
 ---
